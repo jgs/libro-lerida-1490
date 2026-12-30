@@ -1,10 +1,10 @@
 # Dos ciudades: el libro de Lérida de 1490
 
-28 de diciembre de 2026 · Anxo
+28 de diciembre de 2026, corregido el 30 · Anxo
 
 **El hallazgo en una frase.** El único ejemplar que se conocía de un libro impreso en Lérida en 1490 estaba en la catedral de Zaragoza. Hoy el único que se conoce está en la Biblioteca Británica de Londres. Creemos que es el mismo libro, y no hemos encontrado a nadie que lo haya dicho.
 
-**Lo más importante que falta.** No hemos visto el libro y no tenemos un sello, una firma ni una nota que una los dos. Coincide la marca del papel, pero la podría llevar cualquier ejemplar de la misma tirada. Ningún especialista lo ha revisado.
+**Lo más importante que falta.** No hemos visto el libro y no tenemos un sello, una firma ni una nota que una los dos. El libro tampoco está en la lista de 1961, que es incompleta. Ningún especialista ha publicado una revisión.
 
 ## Qué es seguro y qué no
 
@@ -13,10 +13,10 @@
 | El ejemplar que se describió en 1912 y 1917 estaba en la catedral de Zaragoza | 98 % | Lo dicen dos especialistas, y uno cuenta que lo tuvo delante |
 | Hoy esa edición no aparece en ninguna biblioteca de España | 95 % | No está en el catálogo oficial de libros del siglo XV |
 | El de Londres lo compró Albert Ehrman hacia 1953 o 1954 | 90 % | Por los números vecinos de su registro, que sí tienen fecha |
-| El papel de los dos lleva una mano con una estrella | 90 % | Lo apuntó quien vio el de Zaragoza, y hay un calco del de Londres |
+| El papel de los dos lleva una mano con una estrella | 90 % | Lo apuntó quien vio el de Zaragoza, y hay un calco del de Londres. No prueba que sea el mismo |
 | Es el mismo libro | 90 %. ChatGPT, 75 % | Por descarte: solo se ha conocido uno, y aparece en un sitio cuando desaparece del otro |
 | Nadie lo había contado | 75 %. ChatGPT, 70 % | Hemos buscado mucho, pero quedan trabajos sin leer |
-| A este libro lo robaron | No lo sabemos | No hemos visto la lista de 1961 |
+| A este libro lo robaron | No lo sabemos | No está en la lista de 1961, que es incompleta |
 
 Los porcentajes son estimaciones nuestras, no cálculos.
 
@@ -32,6 +32,7 @@ Es un libro de veinte hojas con cartas inventadas del sultán Mehmed II, el que 
 | Años cincuenta | Salen de esa biblioteca más de 500 libros. Hay detenidos en 1961 y condena en 1964 | John Paul Floyd, *A Sorry Saga* (2018) |
 | 1953 o 1954 | Albert Ehrman, coleccionista, compra un ejemplar. Es el número 1188 de su registro | Deducido de los [números vecinos con fecha conocida](datos/registro-ehrman.csv) |
 | 1960 | Franz Babinger publica la lista de los ejemplares que se conocían antes de la guerra mundial. De Lérida pone uno: Zaragoza | [Academia de Baviera, 1960, p. 41, n.º 13](https://www.google.es/books/edition/_/wWFb4t4eDswC) |
+| 1961 | Se imprime en Zaragoza una lista de los libros que faltaban. Este no aparece | *Manuscritos Incunables Raros (1501-1753)* |
 | 1977 | La Biblioteca Británica compra el ejemplar de Ehrman. Hoy es el IA.52610 | [Catálogo mundial ISTC](https://data.cerl.org/istc/im00063500) |
 | 1980 | La Biblioteca Británica lo describe y añade «Not in Haebler», pero sí está | *British Library Journal* 6/1, p. 97 |
 | 1989 y 1990 | El catálogo oficial español no recoge esta edición en ninguna biblioteca de España. La catedral se había inventariado entre 1972 y 1983 | *Catálogo general de incunables en bibliotecas españolas* |
@@ -44,8 +45,19 @@ Es una deducción por descarte. Ninguna de estas pistas basta sola. Juntas pesan
 1. **Solo se ha conocido uno.** Quienes lo citan con datos de antes de la guerra mundial lo ponen en Zaragoza y en ningún otro sitio. Los de hoy lo ponen en Londres y en ningún otro sitio.
 2. **Aparece cuando desaparece.** El de Londres entra en la colección de Ehrman hacia 1953 o 1954. En esos años salían libros de la catedral de Zaragoza.
 3. **Ehrman tenía otros libros de esa catedral.** Lo mostró John Paul Floyd en 2018. Uno de ellos, impreso en Tortosa en 1477, es el número 1199 de su registro: once números después del de Lérida.
-4. **Coincide la marca del papel.** Jiménez Catalán apuntó en 1912 que el papel del de Zaragoza llevaba «mano con estrella». Gerard van Thienen, que fue bibliotecario en La Haya, calcó la marca del ejemplar de Londres: es una mano con una estrella. Los demás ejemplares de la tirada podrían llevarla también.
-5. **Coinciden las hojas.** Los dos tienen los mismos cuadernos y la primera hoja en blanco. Suma poco, porque así salió de la imprenta.
+
+### Lo que coincide y no prueba nada
+
+- **La marca del papel.** Jiménez Catalán apuntó en 1912 que el papel del de Zaragoza llevaba «mano con estrella». Gerard van Thienen, que fue bibliotecario en La Haya, calcó la marca del ejemplar de Londres: es una mano con una estrella. Encajaría igual con cualquier ejemplar de la edición. Solo habría servido para descartar la idea si no coincidiera.
+- **Las hojas.** Los dos tienen los mismos cuadernos y la primera hoja en blanco, porque así salió de la imprenta.
+
+En la primera versión de este informe las dos estaban entre las razones a favor. Las quitamos el 30 de diciembre de 2026. El 90 % no cambia, porque nunca dependió de ellas: sale de los tres puntos de arriba.
+
+### No está en la lista de 1961
+
+En 1961 se imprimió en Zaragoza una lista de los libros que faltaban. La hemos leído y el de Lérida no aparece, ni con su título ni con otro que se le parezca. Tampoco sale nombrado dentro de los tomos que juntaban varias obras.
+
+Es un punto en contra, pero pequeño, porque la lista está incompleta. Buscamos en ella 17 ediciones que Haebler situaba en la catedral y que el catálogo oficial ya no pone allí. Están 14, una de ellas con dudas. Faltan tres: este libro, otro impreso por Botel en Lérida (la *Philosophia pauperum* de Alberto Magno) y el misal de Zaragoza de 1498.
 
 ### La pega más seria
 
@@ -66,7 +78,7 @@ Jiménez Catalán cuenta 25 líneas por página y Haebler, 27. Los dos hablan de
 Hay dos razones probables.
 
 - **Un despiste de 1980.** La Biblioteca Británica describió el libro y escribió «Not in Haebler». Sí está: tomo II, página 113, número 388(5). Y esa entrada dice que el libro se encontró en la catedral de Zaragoza.
-- **Un libro dentro de otro.** El de Zaragoza estaba encuadernado con otros dos. La lista oficial de 1961 cuenta sobre todo tomos, no obras. Pudo quedar sin nombrar.
+- **Un libro dentro de otro.** El de Zaragoza estaba encuadernado con otros dos. La lista de 1961 no lo nombra. Quizá quien la hizo no vio que ese tomo llevaba dentro otra obra, aunque esto es una suposición.
 
 ## Dónde hemos buscado si alguien ya lo contó
 
@@ -83,16 +95,15 @@ Es un buen indicio, no una prueba. Quedan sin leer un artículo de Ehrman de 195
 
 ## La revisión de ChatGPT
 
-Le pedimos que tumbara la idea. No encontró un segundo ejemplar, ni una venta que no cuadre, ni a nadie que lo hubiera contado. Encontró la marca del papel de Londres, que coincide, y la hoja que le falta, que no. Sus notas: que sea el mismo libro, 75; que sea inédito, 70. También avisa de que, sin una marca física, no se puede dar por demostrado, y tiene razón.
+Le pedimos que tumbara la idea. No encontró un segundo ejemplar, ni una venta que no cuadre, ni a nadie que lo hubiera contado. Encontró la marca del papel de Londres, que coincide pero no prueba nada, y la hoja que le falta, que no coincide. Sus notas: que sea el mismo libro, 75; que sea inédito, 70. También avisa de que, sin una marca física, no se puede dar por demostrado, y tiene razón.
 
 ## Qué falta y qué lo cerraría
 
 1. **La línea 1188 del registro de Ehrman.** Se conservaba en la Biblioteca Bodleiana de Oxford. Debería decir la fecha y el vendedor.
 2. **Una foto antigua.** Francisco Vindel reprodujo el comienzo del texto en *El arte tipográfico en España durante el siglo XV*, tomo I (1945), p. 104. Es casi seguro que la foto era del ejemplar de Zaragoza. Comparada mancha a mancha con una foto del de Londres, podría resolverlo en un rato.
 3. **Luz ultravioleta en Londres.** Otro libro de la catedral que acabó en la Biblioteca Británica, impreso en Barcelona en 1475, tenía borrada una fecha, 1593. La había escrito el canónigo Bartolomé Llorente, y Floyd cuenta que con esa luz se volvió a ver. En el de Lérida puede no salir nada, pero no nos consta que nadie lo haya mirado.
-4. **La lista de 1961.** Se imprimió con el título *Manuscritos Incunables Raros (1501-1753)* y no la hemos encontrado en internet. Hay copia en la Biblioteca Nacional.
-5. **La encuadernación.** El de Zaragoza estaba cosido con otros dos libros. El de Londres debería conservar alguna huella de haber sido separado.
-6. **El catálogo de la subasta** de Sotheby’s del 14 y 15 de noviembre de 1977.
+4. **La encuadernación.** El de Zaragoza estaba cosido con otros dos libros, que Jiménez Catalán no nombra. Saber cuáles eran ayudaría a seguirle la pista. El de Londres debería conservar alguna huella de haber sido separado.
+5. **El catálogo de la subasta** de Sotheby’s del 14 y 15 de noviembre de 1977.
 
 ## Qué no decimos
 
@@ -122,6 +133,7 @@ Le pedimos que tumbara la idea. No encontró un segundo ejemplar, ni una venta q
 - John Paul Floyd, *A Sorry Saga: Theft, Forgery, Scholarship and the Vinland Map*, 2018, capítulos 3 a 5.
 - Eloy Fernández Clemente, [«La desaparición de los incunables de La Seo»](https://serhistorico.net/wp-content/uploads/2020/06/1-andalan-robo.pdf), *Andalán* 435-436, 1985, pp. 40 a 45.
 - *Catálogo general de incunables en bibliotecas españolas*, Biblioteca Nacional, 1989 y 1990.
+- *Manuscritos Incunables Raros (1501-1753)*, Zaragoza, 1961. Leídas las listas de manuscritos, incunables y raros. Hay copia en la Biblioteca Nacional.
 
 **El libro y su autor**
 
@@ -130,5 +142,4 @@ Le pedimos que tumbara la idea. No encontró un segundo ejemplar, ni una venta q
 **Visto solo en parte o sin ver**
 
 - Francisco Vindel, *El arte tipográfico en España durante el siglo XV*, tomo I, 1945, p. 104, n.º 62. Visto por fragmentos en Google Libros.
-- *Manuscritos Incunables Raros (1501-1753)*, 1961. Sin ver.
 - Catálogo de la subasta de Sotheby’s del 14 y 15 de noviembre de 1977, primera parte de la colección Broxbourne. Sin ver.

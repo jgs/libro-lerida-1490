@@ -13,7 +13,10 @@ Un libro impreso en Lérida en 1490 estaba en la catedral de Zaragoza. Lo vieron
 - Hasta la guerra mundial solo se conocía uno, el de Zaragoza. Hoy solo se conoce uno, el de Londres.
 - El coleccionista Albert Ehrman lo compró hacia 1953 o 1954. En esos años salieron de la catedral más de quinientos libros.
 - En la misma colección había otros libros de esa catedral. Lo demostró John Paul Floyd en 2018. Uno está en el registro de compras solo once números después.
-- El papel lleva la misma marca. Quien vio el de Zaragoza apuntó «mano con estrella». El calco del de Londres es una mano con una estrella.
+
+**La marca del papel no cuenta como prueba**
+
+Quien vio el de Zaragoza apuntó «mano con estrella», y el calco del de Londres es una mano con una estrella. Encaja, pero encajaría igual con cualquier otro ejemplar de la misma edición. Solo habría servido para descartar la idea si no coincidiera. Al principio la pusimos entre las razones y fue un error (corregido el 30 de diciembre de 2026).
 
 | El de Zaragoza, en 1912 | El de Londres |
 | --- | --- |
@@ -28,12 +31,12 @@ Un libro impreso en Lérida en 1490 estaba en la catedral de Zaragoza. Lo vieron
 | En 1912 y 1917 estaba en la catedral de Zaragoza | 98 % |
 | Hoy no aparece en ninguna biblioteca de España | 95 % |
 | Ehrman compró el de Londres hacia 1953 o 1954 | 90 % |
-| El papel de los dos lleva una mano con una estrella | 90 % |
+| El papel de los dos lleva una mano con una estrella | 90 %, pero no prueba que sea el mismo |
 | Es el mismo libro | 90 %. ChatGPT, que intentó tumbarlo, 75 % |
 | Nadie lo había contado | 75 %. ChatGPT, 70 % |
-| A este libro lo robaron | No lo sabemos |
+| A este libro lo robaron | No lo sabemos. No está en la lista de 1961 |
 
-Los porcentajes son estimaciones nuestras, no cálculos. **No hemos visto el libro y no tenemos un sello ni una firma que lo pruebe.** Otro ejemplar de la misma tirada podría llevar la misma marca. Y al de Londres le falta la última hoja, una en blanco que el de Zaragoza parecía tener. No acusamos a nadie, ni al coleccionista ni a la biblioteca. **Ningún especialista lo ha revisado todavía.**
+Los porcentajes son estimaciones nuestras, no cálculos. **No hemos visto el libro y no tenemos un sello ni una firma que lo pruebe.** Al de Londres le falta la última hoja, una en blanco que el de Zaragoza parecía tener. Y el libro no aparece en la lista de los que faltaban, impresa en 1961. Esa lista está incompleta: tampoco nombra otros dos que estaban en la catedral y hoy no constan allí. No acusamos a nadie, ni al coleccionista ni a la biblioteca. **Ningún especialista ha publicado una revisión.**
 
 ![Haebler, 1917, página 113: «La descubrió el Sr. Ernst en la Bibl. de la Catedral de Zaragoza»](imagenes/haebler-1917.jpg)
 
@@ -44,7 +47,7 @@ Los porcentajes son estimaciones nuestras, no cálculos. **No hemos visto el lib
 - Leer la línea 1188 del registro de compras de Ehrman, que se conservaba en Oxford.
 - Comparar una foto del de Londres con la que publicó Francisco Vindel en 1945 (*El arte tipográfico en España durante el siglo XV*, tomo I, p. 104).
 - Mirar el de Londres con luz ultravioleta. En otro libro de la catedral que acabó allí apareció así una fecha borrada, 1593.
-- Leer la lista de libros que se hizo en 1961.
+- Saber con qué otros dos libros estaba cosido el de Zaragoza. Podrían explicar por qué no sale en la lista de 1961.
 
 Si trabajas con esos papeles, abre un aviso en este repositorio, para confirmarlo o para tumbarlo.
 
@@ -56,7 +59,7 @@ python3 scripts/comprobar.py
 
 ## In English
 
-In 1912 and 1917 two bibliographers described the only known copy of a book printed in Lleida (Lérida) in 1490, Laudivius's *Epistolae Magni Turci*, in the library of Zaragoza Cathedral. It is not in the national catalogue of incunabula in Spanish libraries. The only copy known today is in the British Library (IA.52610). It came from the collection of Albert Ehrman, whose register number 1188 points to a purchase around 1953 or 1954, when more than 500 books left the cathedral. John Paul Floyd showed in 2018 that other books from Zaragoza Cathedral had reached the same collection; one of them is number 1199. The watermark noted in Zaragoza in 1912, a hand with a star, is also the watermark traced from the London copy. In 1980 the British Library described the book as "Not in Haebler", but it is there (part II, p. 113, no. 388(5)), with its location. We believe it is the same copy (90% confident; ChatGPT, asked to refute it, says 75%), and we have not found this published anywhere (75%). This is a deduction: we have not seen the book, we have no ownership mark, and the London copy lacks the final blank leaf that the Zaragoza copy seems to have had. We do not claim that this book was stolen, and we accuse no one. No specialist has reviewed this. Corrections are welcome.
+In 1912 and 1917 two bibliographers described the only known copy of a book printed in Lleida (Lérida) in 1490, Laudivius's *Epistolae Magni Turci*, in the library of Zaragoza Cathedral. It is not in the national catalogue of incunabula in Spanish libraries. The only copy known today is in the British Library (IA.52610). It came from the collection of Albert Ehrman, whose register number 1188 points to a purchase around 1953 or 1954, when more than 500 books left the cathedral. John Paul Floyd showed in 2018 that other books from Zaragoza Cathedral had reached the same collection; one of them is number 1199. The watermark noted in Zaragoza in 1912, a hand with a star, is also the one traced from the London copy, but this is not evidence in favour: it would fit any copy of the edition. The book is not in the list of missing books printed in 1961, which is incomplete. In 1980 the British Library described the book as "Not in Haebler", but it is there (part II, p. 113, no. 388(5)), with its location. We believe it is the same copy (90% confident; ChatGPT, asked to refute it, says 75%), and we have not found this published anywhere (75%). This is a deduction: we have not seen the book, we have no ownership mark, and the London copy lacks the final blank leaf that the Zaragoza copy seems to have had. We do not claim that this book was stolen, and we accuse no one. No specialist has published a review of this. Corrections are welcome.
 
 ## Licencia
 
