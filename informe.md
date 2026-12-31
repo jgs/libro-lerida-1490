@@ -4,7 +4,7 @@
 
 **El hallazgo en una frase.** El único ejemplar que se conocía de un libro impreso en Lérida en 1490 estaba en la catedral de Zaragoza. Hoy el único que se conoce está en la Biblioteca Británica de Londres. Creemos que es el mismo libro, y no hemos encontrado a nadie que lo haya dicho.
 
-**Lo más importante que falta.** No hemos visto el libro y no tenemos un sello, una firma ni una nota que una los dos. El libro tampoco está en la lista de 1961, que es incompleta. Ningún especialista ha publicado una revisión.
+**Lo más importante que falta.** No hemos visto el libro y no tenemos un sello, una firma ni una nota que una los dos. El libro tampoco está en la lista de 1961, que es incompleta. John Paul Floyd, autor de *A Sorry Saga*, ha visto los datos y cree que hay «a strong likelihood», una gran probabilidad, de que el de Londres venga de la catedral (correo del 30 de diciembre de 2026, citado con su permiso). Es su opinión, no una prueba, y nadie ha publicado todavía una revisión.
 
 ## Qué es seguro y qué no
 
@@ -51,7 +51,7 @@ Es una deducción por descarte. Ninguna de estas pistas basta sola. Juntas pesan
 - **La marca del papel.** Jiménez Catalán apuntó en 1912 que el papel del de Zaragoza llevaba «mano con estrella». Gerard van Thienen, que fue bibliotecario en La Haya, calcó la marca del ejemplar de Londres: es una mano con una estrella. Encajaría igual con cualquier ejemplar de la edición. Solo habría servido para descartar la idea si no coincidiera.
 - **Las hojas.** Los dos tienen los mismos cuadernos y la primera hoja en blanco, porque así salió de la imprenta.
 
-En la primera versión de este informe las dos estaban entre las razones a favor. Las quitamos el 30 de diciembre de 2026. El 90 % no cambia, porque nunca dependió de ellas: sale de los tres puntos de arriba.
+En la primera versión de este informe las dos estaban entre las razones a favor. Las quitamos el 30 de diciembre de 2026, después de que John Paul Floyd nos avisara de que la marca del papel no servía como argumento. El 90 % no cambia, porque nunca dependió de ellas: sale de los tres puntos de arriba.
 
 ### No está en la lista de 1961
 
